@@ -1,0 +1,23 @@
+{
+  "activeXtreamId": "primary",
+  "xtreamAccounts": [
+    {
+      "id": "primary",
+      "label": "Primary",
+      "host": "http://pro.business-cloud-8.ru",
+      "username": "47ae1b845762",
+      "password": "5b02d4fa15",
+      "output": "m3u8"
+    }
+  ],
+  "activeProxyId": "res",
+  "proxies": [
+    {
+      "id": "res",
+      "label": "Residential",
+      "url": "http://7oROyQkhs7b9mSj:YnGTC6RnUYD0fP9@87.81.17.179:41802"
+    }
+  ],
+  "streamSecret": "148cf68d6e0458d3c1b7cad0b4f3bd405475395e5365224039bd8830ac6e1956",
+  "streamBypassProxyMode": "auto"
+}

@@ -4,8 +4,8 @@ out/
 .env
 .env.local
 .env.*.local
-admin-settings.json
-data/
+# admin-settings.json / data/ are committed to this repo
+# (credentials are public — rotate before relying on them)
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
