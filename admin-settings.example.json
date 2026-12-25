@@ -1,0 +1,23 @@
+{
+  "activeXtreamId": "primary",
+  "xtreamAccounts": [
+    {
+      "id": "primary",
+      "label": "Primary",
+      "host": "http://line.example.com:80",
+      "username": "your_username",
+      "password": "your_password",
+      "output": "m3u8"
+    }
+  ],
+  "activeProxyId": "res",
+  "proxies": [
+    {
+      "id": "res",
+      "label": "ISP residential",
+      "url": "http://proxyuser:proxypass@residential.vendor.com:8000"
+    }
+  ],
+  "streamSecret": "",
+  "streamBypassProxyMode": "auto"
+}

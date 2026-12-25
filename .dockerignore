@@ -1,0 +1,17 @@
+.git/
+.gitignore
+.github/
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+admin-settings.json
+data/
+README.md
+Dockerfile
+.dockerignore
+.vscode/
+.idea/
+*.log
